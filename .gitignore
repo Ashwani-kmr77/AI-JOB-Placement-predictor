@@ -1,0 +1,17 @@
+# Ignore Python virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node / JupyterLab build files (optional)
+*.map
+*.log
